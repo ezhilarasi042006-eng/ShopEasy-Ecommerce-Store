@@ -1,3 +1,7 @@
+## Live Demo
+
+Visit ShopEasy: https://shop-easy-ecommerce-store-hdwk.vercel.app/
+
 # 🛍️ ShopEasy – E-Commerce Storefront
 
 A responsive e-commerce storefront built using React and the Fake Store API. Users can browse products, search for items, filter by category, sort by price, view product details, and manage their shopping cart.
