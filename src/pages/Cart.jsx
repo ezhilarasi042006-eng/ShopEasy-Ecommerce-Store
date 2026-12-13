@@ -11,14 +11,14 @@ function Cart() {
   } = useContext(CartContext)
   if (cart.length === 0) {
   return (
-    <div>
-      <h1>Your Cart is Empty</h1>
-      <p>You haven't added any products yet.</p>
+    <div className="empty-cart">
+  <h1>Your Cart is Empty</h1>
+  <p>You haven't added any products yet.</p>
 
-      <Link to="/">
-        Continue Shopping
-      </Link>
-    </div>
+  <Link to="/">
+    Continue Shopping
+  </Link>
+</div>
   )
 }
 
