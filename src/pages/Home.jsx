@@ -119,7 +119,9 @@ const sortedProducts = [...filteredProducts].sort((a, b) => {
       
     ))
   ) : (
-    <h2>Product Not Available</h2>
+    <h2 className="empty-message">
+  No products found. Try a different search!
+</h2>
   )}
 </div>
 
