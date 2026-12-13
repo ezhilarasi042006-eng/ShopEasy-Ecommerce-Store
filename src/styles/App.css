@@ -233,3 +233,16 @@ nav a:hover {
     font-size: 28px;
   }
 }
+/* LOADING AND ERROR MESSAGES */
+
+.loading-message,
+.error-message {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.error-message {
+  color: #d32f2f;
+}

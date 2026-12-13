@@ -11,14 +11,13 @@ function Home() {
   const [sortOrder, setSortOrder] = useState('default')
 
   if (loading) {
-    return <h2>Loading products...</h2>
-  }
+  return <h2 className="loading-message">Loading products...</h2>
+}
 
-  if (error) {
-    return <h2>Error: {error}</h2>
-  }
+if (error) {
+  return <h2 className="error-message">Error: {error}</h2>
+}
 
-  
 
 const filteredProducts = products.filter((product) => {
   const matchesCategory =
